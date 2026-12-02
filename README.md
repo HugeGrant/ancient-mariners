@@ -1,2 +1,2 @@
 # The Ancient Mariners
-Official podcast website. Audio hosted by Acast.
+Podcast website. Audio hosted by Acast. Episode snapshot: 2 December 2026.
